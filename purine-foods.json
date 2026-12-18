@@ -9,7 +9,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Sweetbreads",
+      "ru": "Зобная железа",
+      "zh-Hans": "牛胸腺",
+      "ja": "胸腺（リードヴォー）",
+      "de": "Kalbsbries",
+      "fr": "Ris de veau",
+      "es": "Mollejas",
+      "zh-Hant": "小牛胸腺"
+    },
+    "notes": {}
   },
   {
     "id": "beef_liver",
@@ -21,7 +32,18 @@
     "serving_g": 114,
     "mg_serving": 224.6,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Beef liver",
+      "ru": "Говяжья печень",
+      "zh-Hans": "牛肝",
+      "ja": "牛レバー",
+      "de": "Rinderleber",
+      "fr": "Foie de bœuf",
+      "es": "Hígado de res",
+      "zh-Hant": "牛肝"
+    },
+    "notes": {}
   },
   {
     "id": "chicken_liver",
@@ -33,7 +55,18 @@
     "serving_g": 114,
     "mg_serving": 277,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Chicken liver",
+      "ru": "Куриная печень",
+      "zh-Hans": "鸡肝",
+      "ja": "鶏レバー",
+      "de": "Hühnerleber",
+      "fr": "Foie de volaille",
+      "es": "Hígado de pollo",
+      "zh-Hant": "雞肝"
+    },
+    "notes": {}
   },
   {
     "id": "pork_liver",
@@ -45,7 +78,18 @@
     "serving_g": 114,
     "mg_serving": 329.5,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Pork liver",
+      "ru": "Свиная печень",
+      "zh-Hans": "猪肝",
+      "ja": "豚レバー",
+      "de": "Schweineleber",
+      "fr": "Foie de porc",
+      "es": "Hígado de cerdo",
+      "zh-Hant": "豬肝"
+    },
+    "notes": {}
   },
   {
     "id": "kidney",
@@ -57,7 +101,18 @@
     "serving_g": 114,
     "mg_serving": 242.8,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Kidney",
+      "ru": "Почки",
+      "zh-Hans": "腰子（肾）",
+      "ja": "腎臓（マメ）",
+      "de": "Nieren",
+      "fr": "Rognons",
+      "es": "Riñones",
+      "zh-Hant": "腰子（腎）"
+    },
+    "notes": {}
   },
   {
     "id": "anchovies",
@@ -69,7 +124,18 @@
     "serving_g": 110,
     "mg_serving": 452.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Anchovies",
+      "ru": "Анчоусы",
+      "zh-Hans": "凤尾鱼（鳀鱼）",
+      "ja": "カタクチイワシ（アンチョビ）",
+      "de": "Sardellen",
+      "fr": "Anchois",
+      "es": "Anchoas",
+      "zh-Hant": "鯷魚"
+    },
+    "notes": {}
   },
   {
     "id": "sardines",
@@ -81,7 +147,18 @@
     "serving_g": 110,
     "mg_serving": 379.5,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Sardines",
+      "ru": "Сардины",
+      "zh-Hans": "沙丁鱼",
+      "ja": "イワシ",
+      "de": "Sardinen",
+      "fr": "Sardines",
+      "es": "Sardinas",
+      "zh-Hant": "沙丁魚"
+    },
+    "notes": {}
   },
   {
     "id": "sprats",
@@ -93,7 +170,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Sprats",
+      "ru": "Шпроты",
+      "zh-Hans": "黍鲱（小鲱鱼）",
+      "ja": "スプラット",
+      "de": "Sprotten",
+      "fr": "Sprats",
+      "es": "Espadines",
+      "zh-Hant": "黍鯡（小鯡魚）"
+    },
+    "notes": {}
   },
   {
     "id": "ocean_perch",
@@ -105,7 +193,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Ocean perch (redfish)",
+      "ru": "Морской окунь",
+      "zh-Hans": "红鱼（平鲉）",
+      "ja": "アカウオ",
+      "de": "Rotbarsch",
+      "fr": "Sébaste",
+      "es": "Gallineta nórdica",
+      "zh-Hant": "紅魚（平鮋）"
+    },
+    "notes": {}
   },
   {
     "id": "yeast_extract",
@@ -117,7 +216,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Yeast extract (Marmite, Bovril)",
+      "ru": "Дрожжевой экстракт (Marmite, Bovril)",
+      "zh-Hans": "酵母提取物（Marmite、Bovril）",
+      "ja": "酵母エキス（Marmite、Bovril）",
+      "de": "Hefeextrakt (Marmite, Bovril)",
+      "fr": "Extrait de levure (Marmite, Bovril)",
+      "es": "Extracto de levadura (Marmite, Bovril)",
+      "zh-Hant": "酵母萃取物（Marmite、Bovril）"
+    },
+    "notes": {}
   },
   {
     "id": "gravy",
@@ -129,7 +239,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Gravy / meat extract",
+      "ru": "Мясная подлива / мясной экстракт",
+      "zh-Hans": "肉汁 / 肉类提取物",
+      "ja": "グレイビー／肉エキス",
+      "de": "Bratensoße / Fleischextrakt",
+      "fr": "Sauce au jus / extrait de viande",
+      "es": "Jugo de carne / extracto de carne",
+      "zh-Hant": "肉汁／肉類萃取物"
+    },
+    "notes": {}
   },
   {
     "id": "mackerel_canned",
@@ -141,7 +262,18 @@
     "serving_g": 85,
     "mg_serving": 209.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Mackerel (canned)",
+      "ru": "Скумбрия (консервы)",
+      "zh-Hans": "鲭鱼（罐头）",
+      "ja": "サバ（缶詰）",
+      "de": "Makrele (Konserve)",
+      "fr": "Maquereau (en conserve)",
+      "es": "Caballa (en conserva)",
+      "zh-Hant": "鯖魚（罐頭）"
+    },
+    "notes": {}
   },
   {
     "id": "brain",
@@ -153,7 +285,18 @@
     "serving_g": 114,
     "mg_serving": 184.7,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Brain",
+      "ru": "Мозги",
+      "zh-Hans": "脑花",
+      "ja": "脳",
+      "de": "Hirn",
+      "fr": "Cervelle",
+      "es": "Sesos",
+      "zh-Hant": "腦"
+    },
+    "notes": {}
   },
   {
     "id": "heart",
@@ -165,7 +308,18 @@
     "serving_g": 114,
     "mg_serving": 194.9,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Heart",
+      "ru": "Сердце",
+      "zh-Hans": "动物心脏",
+      "ja": "ハツ（心臓）",
+      "de": "Herz",
+      "fr": "Cœur",
+      "es": "Corazón",
+      "zh-Hant": "動物心臟"
+    },
+    "notes": {}
   },
   {
     "id": "mackerel",
@@ -177,7 +331,18 @@
     "serving_g": 110,
     "mg_serving": 213.4,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Mackerel",
+      "ru": "Скумбрия",
+      "zh-Hans": "鲭鱼",
+      "ja": "サバ",
+      "de": "Makrele",
+      "fr": "Maquereau",
+      "es": "Caballa",
+      "zh-Hant": "鯖魚"
+    },
+    "notes": {}
   },
   {
     "id": "salmon",
@@ -189,7 +354,18 @@
     "serving_g": 110,
     "mg_serving": 275,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Salmon",
+      "ru": "Лосось",
+      "zh-Hans": "三文鱼",
+      "ja": "サケ（サーモン）",
+      "de": "Lachs",
+      "fr": "Saumon",
+      "es": "Salmón",
+      "zh-Hant": "鮭魚"
+    },
+    "notes": {}
   },
   {
     "id": "halibut",
@@ -201,7 +377,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Halibut",
+      "ru": "Палтус",
+      "zh-Hans": "大比目鱼",
+      "ja": "オヒョウ",
+      "de": "Heilbutt",
+      "fr": "Flétan",
+      "es": "Fletán",
+      "zh-Hant": "大比目魚"
+    },
+    "notes": {}
   },
   {
     "id": "pollock",
@@ -213,7 +400,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Pollock (saithe)",
+      "ru": "Сайда (минтай)",
+      "zh-Hans": "绿青鳕（狭鳕）",
+      "ja": "スケトウダラ（セイス）",
+      "de": "Seelachs (Köhler)",
+      "fr": "Lieu noir",
+      "es": "Carbonero (abadejo)",
+      "zh-Hant": "綠青鱈（狹鱈）"
+    },
+    "notes": {}
   },
   {
     "id": "shrimp",
@@ -225,7 +423,18 @@
     "serving_g": 110,
     "mg_serving": 200.6,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Shrimp / prawns",
+      "ru": "Креветки",
+      "zh-Hans": "虾",
+      "ja": "エビ",
+      "de": "Garnelen",
+      "fr": "Crevettes",
+      "es": "Gambas / camarones",
+      "zh-Hant": "蝦"
+    },
+    "notes": {}
   },
   {
     "id": "mussels",
@@ -237,7 +446,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Mussels",
+      "ru": "Мидии",
+      "zh-Hans": "青口（贻贝）",
+      "ja": "ムール貝",
+      "de": "Miesmuscheln",
+      "fr": "Moules",
+      "es": "Mejillones",
+      "zh-Hant": "淡菜（貽貝）"
+    },
+    "notes": {}
   },
   {
     "id": "chicken_breast",
@@ -249,7 +469,18 @@
     "serving_g": 114,
     "mg_serving": 199.4,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Chicken breast (with skin)",
+      "ru": "Куриная грудка (с кожей)",
+      "zh-Hans": "鸡胸肉（带皮）",
+      "ja": "鶏むね肉（皮つき）",
+      "de": "Hähnchenbrust (mit Haut)",
+      "fr": "Blanc de poulet (avec la peau)",
+      "es": "Pechuga de pollo (con piel)",
+      "zh-Hant": "雞胸肉（帶皮）"
+    },
+    "notes": {}
   },
   {
     "id": "goose",
@@ -261,7 +492,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Goose",
+      "ru": "Гусь",
+      "zh-Hans": "鹅肉",
+      "ja": "ガチョウ",
+      "de": "Gans",
+      "fr": "Oie",
+      "es": "Ganso",
+      "zh-Hant": "鵝肉"
+    },
+    "notes": {}
   },
   {
     "id": "venison",
@@ -273,7 +515,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Venison",
+      "ru": "Оленина",
+      "zh-Hans": "鹿肉",
+      "ja": "鹿肉",
+      "de": "Hirschfleisch",
+      "fr": "Viande de cerf",
+      "es": "Carne de venado",
+      "zh-Hant": "鹿肉"
+    },
+    "notes": {}
   },
   {
     "id": "trout",
@@ -285,19 +538,50 @@
     "serving_g": 110,
     "mg_serving": 199.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Trout",
+      "ru": "Форель",
+      "zh-Hans": "鳟鱼",
+      "ja": "マス",
+      "de": "Forelle",
+      "fr": "Truite",
+      "es": "Trucha",
+      "zh-Hant": "鱒魚"
+    },
+    "notes": {}
   },
   {
     "id": "tuna_fresh",
-    "name_en": "Canned tuna is much lower",
-    "name_ru": "В консервированном тунце их намного меньше",
+    "name_en": "Tuna (fresh)",
+    "name_ru": "Тунец (свежий)",
     "group": "oilyFish",
     "level": "high",
     "mg_100g": 157.2,
     "serving_g": 110,
     "mg_serving": 172.9,
     "note_en": "Canned tuna is much lower",
-    "note_ru": "В консервированном тунце пуринов заметно меньше"
+    "note_ru": "В консервированном тунце их намного меньше",
+    "names": {
+      "en": "Tuna (fresh)",
+      "ru": "Тунец (свежий)",
+      "zh-Hans": "金枪鱼（新鲜）",
+      "ja": "マグロ（生）",
+      "de": "Thunfisch (frisch)",
+      "fr": "Thon (frais)",
+      "es": "Atún (fresco)",
+      "zh-Hant": "鮪魚（新鮮）"
+    },
+    "notes": {
+      "en": "Canned tuna is much lower",
+      "ru": "В консервированном тунце их намного меньше",
+      "zh-Hans": "罐装金枪鱼的含量低得多",
+      "ja": "ツナ缶ではずっと少なくなります",
+      "de": "Thunfisch aus der Dose liegt deutlich niedriger",
+      "fr": "Le thon en conserve en contient bien moins",
+      "es": "El atún en lata contiene mucho menos",
+      "zh-Hant": "罐裝鮪魚的含量低得多"
+    }
   },
   {
     "id": "tongue",
@@ -309,7 +593,18 @@
     "serving_g": 114,
     "mg_serving": 103.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Tongue",
+      "ru": "Язык",
+      "zh-Hans": "舌头（牛舌、猪舌）",
+      "ja": "タン（舌）",
+      "de": "Zunge",
+      "fr": "Langue",
+      "es": "Lengua",
+      "zh-Hant": "舌頭（牛舌、豬舌）"
+    },
+    "notes": {}
   },
   {
     "id": "cod",
@@ -321,7 +616,18 @@
     "serving_g": 110,
     "mg_serving": 121.3,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Cod",
+      "ru": "Треска",
+      "zh-Hans": "鳕鱼",
+      "ja": "タラ",
+      "de": "Kabeljau",
+      "fr": "Cabillaud",
+      "es": "Bacalao",
+      "zh-Hant": "鱈魚"
+    },
+    "notes": {}
   },
   {
     "id": "haddock",
@@ -333,7 +639,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Haddock",
+      "ru": "Пикша",
+      "zh-Hans": "黑线鳕",
+      "ja": "コダラ（ハドック）",
+      "de": "Schellfisch",
+      "fr": "Églefin",
+      "es": "Eglefino",
+      "zh-Hant": "黑線鱈"
+    },
+    "notes": {}
   },
   {
     "id": "sole",
@@ -345,7 +662,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Sole",
+      "ru": "Морской язык",
+      "zh-Hans": "鳎鱼（龙利鱼）",
+      "ja": "シタビラメ",
+      "de": "Seezunge",
+      "fr": "Sole",
+      "es": "Lenguado",
+      "zh-Hant": "鰨魚（龍利魚）"
+    },
+    "notes": {}
   },
   {
     "id": "carp",
@@ -357,7 +685,18 @@
     "serving_g": 110,
     "mg_serving": 113.5,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Carp",
+      "ru": "Карп",
+      "zh-Hans": "鲤鱼",
+      "ja": "コイ",
+      "de": "Karpfen",
+      "fr": "Carpe",
+      "es": "Carpa",
+      "zh-Hant": "鯉魚"
+    },
+    "notes": {}
   },
   {
     "id": "tuna_canned",
@@ -369,7 +708,18 @@
     "serving_g": 85,
     "mg_serving": 120.7,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Tuna (canned in water)",
+      "ru": "Тунец (консервы в собственном соку)",
+      "zh-Hans": "金枪鱼（水浸罐头）",
+      "ja": "ツナ缶（水煮）",
+      "de": "Thunfisch (Dose, im eigenen Saft)",
+      "fr": "Thon (en conserve, au naturel)",
+      "es": "Atún (en lata, al natural)",
+      "zh-Hant": "鮪魚（水煮罐頭）"
+    },
+    "notes": {}
   },
   {
     "id": "salmon_canned",
@@ -381,7 +731,18 @@
     "serving_g": 85,
     "mg_serving": 74.8,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Salmon (canned)",
+      "ru": "Лосось (консервы)",
+      "zh-Hans": "三文鱼（罐头）",
+      "ja": "サケ缶",
+      "de": "Lachs (Konserve)",
+      "fr": "Saumon (en conserve)",
+      "es": "Salmón (en conserva)",
+      "zh-Hant": "鮭魚（罐頭）"
+    },
+    "notes": {}
   },
   {
     "id": "lobster",
@@ -393,7 +754,18 @@
     "serving_g": 110,
     "mg_serving": 112.4,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Lobster",
+      "ru": "Омар (лобстер)",
+      "zh-Hans": "龙虾",
+      "ja": "ロブスター",
+      "de": "Hummer",
+      "fr": "Homard",
+      "es": "Bogavante / langosta",
+      "zh-Hant": "龍蝦"
+    },
+    "notes": {}
   },
   {
     "id": "crab",
@@ -405,7 +777,18 @@
     "serving_g": 85,
     "mg_serving": 125.5,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Crab",
+      "ru": "Краб",
+      "zh-Hans": "螃蟹",
+      "ja": "カニ",
+      "de": "Krabbe",
+      "fr": "Crabe",
+      "es": "Cangrejo",
+      "zh-Hant": "螃蟹"
+    },
+    "notes": {}
   },
   {
     "id": "oysters",
@@ -417,7 +800,18 @@
     "serving_g": 110,
     "mg_serving": 134.2,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Oysters",
+      "ru": "Устрицы",
+      "zh-Hans": "生蚝（牡蛎）",
+      "ja": "カキ（牡蠣）",
+      "de": "Austern",
+      "fr": "Huîtres",
+      "es": "Ostras",
+      "zh-Hant": "生蠔（牡蠣）"
+    },
+    "notes": {}
   },
   {
     "id": "beef",
@@ -429,7 +823,18 @@
     "serving_g": 85,
     "mg_serving": 106.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Beef",
+      "ru": "Говядина",
+      "zh-Hans": "牛肉",
+      "ja": "牛肉",
+      "de": "Rindfleisch",
+      "fr": "Bœuf",
+      "es": "Carne de res",
+      "zh-Hant": "牛肉"
+    },
+    "notes": {}
   },
   {
     "id": "ham",
@@ -441,7 +846,18 @@
     "serving_g": 55,
     "mg_serving": 137.7,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Ham",
+      "ru": "Ветчина",
+      "zh-Hans": "火腿",
+      "ja": "ハム",
+      "de": "Schinken",
+      "fr": "Jambon",
+      "es": "Jamón",
+      "zh-Hant": "火腿"
+    },
+    "notes": {}
   },
   {
     "id": "bacon",
@@ -453,7 +869,18 @@
     "serving_g": 54,
     "mg_serving": 76,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Bacon",
+      "ru": "Бекон",
+      "zh-Hans": "培根",
+      "ja": "ベーコン",
+      "de": "Frühstücksspeck",
+      "fr": "Bacon",
+      "es": "Tocino (beicon)",
+      "zh-Hant": "培根"
+    },
+    "notes": {}
   },
   {
     "id": "duck",
@@ -465,7 +892,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Duck",
+      "ru": "Утка",
+      "zh-Hans": "鸭肉",
+      "ja": "鴨肉",
+      "de": "Ente",
+      "fr": "Canard",
+      "es": "Pato",
+      "zh-Hant": "鴨肉"
+    },
+    "notes": {}
   },
   {
     "id": "chicken_leg",
@@ -477,7 +915,18 @@
     "serving_g": 85,
     "mg_serving": 126.6,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Chicken thigh (roasted)",
+      "ru": "Куриное бедро (запечённое)",
+      "zh-Hans": "鸡大腿（烤）",
+      "ja": "鶏の上もも肉（ロースト）",
+      "de": "Hähnchenoberschenkel (gebraten)",
+      "fr": "Haut de cuisse de poulet (rôti)",
+      "es": "Contramuslo de pollo (asado)",
+      "zh-Hant": "雞大腿（烤）"
+    },
+    "notes": {}
   },
   {
     "id": "white_beans_dried",
@@ -489,7 +938,18 @@
     "serving_g": 35,
     "mg_serving": 70.7,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "White beans (dried)",
+      "ru": "Белая фасоль (сухая)",
+      "zh-Hans": "白芸豆（干）",
+      "ja": "白いんげん豆（乾燥）",
+      "de": "Weiße Bohnen (getrocknet)",
+      "fr": "Haricots blancs (secs)",
+      "es": "Alubias blancas (secas)",
+      "zh-Hant": "白腰豆（乾）"
+    },
+    "notes": {}
   },
   {
     "id": "chickpeas_dried",
@@ -501,7 +961,18 @@
     "serving_g": 35,
     "mg_serving": 19.6,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Chickpeas (dried)",
+      "ru": "Нут (сухой)",
+      "zh-Hans": "鹰嘴豆（干）",
+      "ja": "ひよこ豆（乾燥）",
+      "de": "Kichererbsen (getrocknet)",
+      "fr": "Pois chiches (secs)",
+      "es": "Garbanzos (secos)",
+      "zh-Hant": "鷹嘴豆（乾）"
+    },
+    "notes": {}
   },
   {
     "id": "sunflower_seeds",
@@ -513,7 +984,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Sunflower seeds",
+      "ru": "Семечки подсолнечника",
+      "zh-Hans": "葵花籽",
+      "ja": "ひまわりの種",
+      "de": "Sonnenblumenkerne",
+      "fr": "Graines de tournesol",
+      "es": "Semillas de girasol",
+      "zh-Hant": "葵花子"
+    },
+    "notes": {}
   },
   {
     "id": "oats_raw",
@@ -525,7 +1007,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Oats (whole, dry)",
+      "ru": "Овёс (цельный, сухой)",
+      "zh-Hans": "燕麦（全谷物，干）",
+      "ja": "オーツ麦（全粒、乾燥）",
+      "de": "Hafer (Vollkorn, trocken)",
+      "fr": "Avoine (complète, crue)",
+      "es": "Avena (integral, seca)",
+      "zh-Hant": "燕麥（全穀，乾）"
+    },
+    "notes": {}
   },
   {
     "id": "wholegrain_bread",
@@ -537,7 +1030,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Wholegrain bread",
+      "ru": "Цельнозерновой хлеб",
+      "zh-Hans": "全麦面包",
+      "ja": "全粒粉パン",
+      "de": "Vollkornbrot",
+      "fr": "Pain complet",
+      "es": "Pan integral",
+      "zh-Hant": "全麥麵包"
+    },
+    "notes": {}
   },
   {
     "id": "porcini",
@@ -549,7 +1053,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Porcini mushrooms",
+      "ru": "Белые грибы",
+      "zh-Hans": "牛肝菌",
+      "ja": "ポルチーニ茸",
+      "de": "Steinpilze",
+      "fr": "Cèpes",
+      "es": "Boletus (hongos porcini)",
+      "zh-Hant": "牛肝菌"
+    },
+    "notes": {}
   },
   {
     "id": "herring",
@@ -561,7 +1076,18 @@
     "serving_g": 110,
     "mg_serving": 153.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Herring",
+      "ru": "Сельдь",
+      "zh-Hans": "鲱鱼",
+      "ja": "ニシン",
+      "de": "Hering",
+      "fr": "Hareng",
+      "es": "Arenque",
+      "zh-Hant": "鯡魚"
+    },
+    "notes": {}
   },
   {
     "id": "scallops",
@@ -573,7 +1099,18 @@
     "serving_g": 110,
     "mg_serving": 84.2,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Scallops",
+      "ru": "Морские гребешки",
+      "zh-Hans": "扇贝",
+      "ja": "ホタテ",
+      "de": "Jakobsmuscheln",
+      "fr": "Coquilles Saint-Jacques",
+      "es": "Vieiras",
+      "zh-Hant": "扇貝"
+    },
+    "notes": {}
   },
   {
     "id": "turkey",
@@ -585,7 +1122,18 @@
     "serving_g": 114,
     "mg_serving": 109.4,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Turkey",
+      "ru": "Индейка",
+      "zh-Hans": "火鸡",
+      "ja": "七面鳥（ターキー）",
+      "de": "Pute",
+      "fr": "Dinde",
+      "es": "Pavo",
+      "zh-Hant": "火雞"
+    },
+    "notes": {}
   },
   {
     "id": "veal",
@@ -597,7 +1145,18 @@
     "serving_g": 85,
     "mg_serving": 121.3,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Veal",
+      "ru": "Телятина",
+      "zh-Hans": "小牛肉",
+      "ja": "子牛肉",
+      "de": "Kalbfleisch",
+      "fr": "Veau",
+      "es": "Ternera",
+      "zh-Hant": "小牛肉"
+    },
+    "notes": {}
   },
   {
     "id": "lamb",
@@ -609,7 +1168,18 @@
     "serving_g": 114,
     "mg_serving": 145.3,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Lamb",
+      "ru": "Баранина (ягнятина)",
+      "zh-Hans": "羊肉",
+      "ja": "ラム肉",
+      "de": "Lammfleisch",
+      "fr": "Agneau",
+      "es": "Cordero",
+      "zh-Hant": "羊肉"
+    },
+    "notes": {}
   },
   {
     "id": "pork",
@@ -621,31 +1191,82 @@
     "serving_g": 85,
     "mg_serving": 101.8,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Pork",
+      "ru": "Свинина",
+      "zh-Hans": "猪肉",
+      "ja": "豚肉",
+      "de": "Schweinefleisch",
+      "fr": "Porc",
+      "es": "Cerdo",
+      "zh-Hant": "豬肉"
+    },
+    "notes": {}
   },
   {
     "id": "lentils_dried",
-    "name_en": "Much lower once cooked",
-    "name_ru": "После варки намного меньше",
+    "name_en": "Lentils (dried)",
+    "name_ru": "Чечевица (сухая)",
     "group": "legume",
     "level": "moderate",
     "mg_100g": 222,
     "serving_g": 35,
     "mg_serving": 77.7,
     "note_en": "Much lower once cooked",
-    "note_ru": "После варки содержание пуринов на 100 г заметно ниже"
+    "note_ru": "После варки намного меньше",
+    "names": {
+      "en": "Lentils (dried)",
+      "ru": "Чечевица (сухая)",
+      "zh-Hans": "小扁豆（干）",
+      "ja": "レンズ豆（乾燥）",
+      "de": "Linsen (getrocknet)",
+      "fr": "Lentilles (sèches)",
+      "es": "Lentejas (secas)",
+      "zh-Hant": "扁豆（乾）"
+    },
+    "notes": {
+      "en": "Much lower once cooked",
+      "ru": "После варки намного меньше",
+      "zh-Hans": "煮熟后低得多",
+      "ja": "加熱調理後はずっと少なくなります",
+      "de": "Gekocht deutlich niedriger",
+      "fr": "Beaucoup moins après cuisson",
+      "es": "Mucho menos tras la cocción",
+      "zh-Hant": "煮熟後低得多"
+    }
   },
   {
     "id": "soybeans_dried",
-    "name_en": "Much lower once cooked",
-    "name_ru": "После варки намного меньше",
+    "name_en": "Soybeans (dried)",
+    "name_ru": "Соевые бобы (сухие)",
     "group": "legume",
     "level": "moderate",
     "mg_100g": 172.5,
     "serving_g": 35,
     "mg_serving": 60.4,
     "note_en": "Much lower once cooked",
-    "note_ru": "После варки содержание пуринов на 100 г заметно ниже"
+    "note_ru": "После варки намного меньше",
+    "names": {
+      "en": "Soybeans (dried)",
+      "ru": "Соевые бобы (сухие)",
+      "zh-Hans": "黄豆（干）",
+      "ja": "大豆（乾燥）",
+      "de": "Sojabohnen (getrocknet)",
+      "fr": "Soja (graines sèches)",
+      "es": "Soja en grano (seca)",
+      "zh-Hant": "黃豆（乾）"
+    },
+    "notes": {
+      "en": "Much lower once cooked",
+      "ru": "После варки намного меньше",
+      "zh-Hans": "煮熟后低得多",
+      "ja": "加熱調理後はずっと少なくなります",
+      "de": "Gekocht deutlich niedriger",
+      "fr": "Beaucoup moins après cuisson",
+      "es": "Mucho menos tras la cocción",
+      "zh-Hant": "煮熟後低得多"
+    }
   },
   {
     "id": "asparagus",
@@ -657,7 +1278,18 @@
     "serving_g": 85,
     "mg_serving": 28,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Asparagus",
+      "ru": "Спаржа",
+      "zh-Hans": "芦笋",
+      "ja": "アスパラガス",
+      "de": "Spargel",
+      "fr": "Asperges",
+      "es": "Espárragos",
+      "zh-Hant": "蘆筍"
+    },
+    "notes": {}
   },
   {
     "id": "spinach",
@@ -669,7 +1301,18 @@
     "serving_g": 85,
     "mg_serving": 43.6,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Spinach",
+      "ru": "Шпинат",
+      "zh-Hans": "菠菜",
+      "ja": "ほうれん草",
+      "de": "Spinat",
+      "fr": "Épinards",
+      "es": "Espinacas",
+      "zh-Hant": "菠菜"
+    },
+    "notes": {}
   },
   {
     "id": "cauliflower",
@@ -681,7 +1324,18 @@
     "serving_g": 85,
     "mg_serving": 28.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Cauliflower",
+      "ru": "Цветная капуста",
+      "zh-Hans": "花菜（菜花）",
+      "ja": "カリフラワー",
+      "de": "Blumenkohl",
+      "fr": "Chou-fleur",
+      "es": "Coliflor",
+      "zh-Hant": "白花椰菜"
+    },
+    "notes": {}
   },
   {
     "id": "mushrooms",
@@ -693,7 +1347,18 @@
     "serving_g": 85,
     "mg_serving": 39.9,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Mushrooms (button)",
+      "ru": "Шампиньоны",
+      "zh-Hans": "口蘑（白蘑菇）",
+      "ja": "マッシュルーム",
+      "de": "Champignons",
+      "fr": "Champignons de Paris",
+      "es": "Champiñones",
+      "zh-Hant": "洋菇"
+    },
+    "notes": {}
   },
   {
     "id": "broccoli",
@@ -705,7 +1370,18 @@
     "serving_g": 85,
     "mg_serving": 59.5,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Broccoli",
+      "ru": "Брокколи",
+      "zh-Hans": "西兰花",
+      "ja": "ブロッコリー",
+      "de": "Brokkoli",
+      "fr": "Brocoli",
+      "es": "Brócoli",
+      "zh-Hant": "綠花椰菜"
+    },
+    "notes": {}
   },
   {
     "id": "kale",
@@ -717,7 +1393,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Kale",
+      "ru": "Капуста кале",
+      "zh-Hans": "羽衣甘蓝",
+      "ja": "ケール",
+      "de": "Grünkohl",
+      "fr": "Chou kale",
+      "es": "Col rizada (kale)",
+      "zh-Hant": "羽衣甘藍"
+    },
+    "notes": {}
   },
   {
     "id": "brussels_sprouts",
@@ -729,7 +1416,18 @@
     "serving_g": 85,
     "mg_serving": 33,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Brussels sprouts",
+      "ru": "Брюссельская капуста",
+      "zh-Hans": "抱子甘蓝",
+      "ja": "芽キャベツ",
+      "de": "Rosenkohl",
+      "fr": "Choux de Bruxelles",
+      "es": "Coles de Bruselas",
+      "zh-Hant": "抱子甘藍"
+    },
+    "notes": {}
   },
   {
     "id": "peppers",
@@ -741,7 +1439,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Peppers",
+      "ru": "Сладкий перец",
+      "zh-Hans": "甜椒",
+      "ja": "ピーマン・パプリカ",
+      "de": "Paprika",
+      "fr": "Poivrons",
+      "es": "Pimientos",
+      "zh-Hant": "甜椒"
+    },
+    "notes": {}
   },
   {
     "id": "carrot",
@@ -753,7 +1462,18 @@
     "serving_g": 85,
     "mg_serving": 1.8,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Carrot",
+      "ru": "Морковь",
+      "zh-Hans": "胡萝卜",
+      "ja": "ニンジン",
+      "de": "Karotte",
+      "fr": "Carotte",
+      "es": "Zanahoria",
+      "zh-Hant": "紅蘿蔔"
+    },
+    "notes": {}
   },
   {
     "id": "potato",
@@ -765,19 +1485,50 @@
     "serving_g": 110,
     "mg_serving": 7.2,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Potato",
+      "ru": "Картофель",
+      "zh-Hans": "土豆（马铃薯）",
+      "ja": "ジャガイモ",
+      "de": "Kartoffel",
+      "fr": "Pomme de terre",
+      "es": "Patata / papa",
+      "zh-Hant": "馬鈴薯"
+    },
+    "notes": {}
   },
   {
     "id": "tomato",
-    "name_en": "Low in purine, but some people report it as a trigger",
-    "name_ru": "Мало пуринов, но некоторые отмечают его как провокатор",
+    "name_en": "Tomato",
+    "name_ru": "Помидор",
     "group": "vegetable",
     "level": "low",
     "mg_100g": 6.6,
     "serving_g": 85,
     "mg_serving": 5.6,
     "note_en": "Low in purine, but some people report it as a trigger",
-    "note_ru": "Низкое содержание пуринов, но часть людей отмечает как индивидуальный триггер"
+    "note_ru": "Мало пуринов, но некоторые отмечают его как провокатор",
+    "names": {
+      "en": "Tomato",
+      "ru": "Помидор",
+      "zh-Hans": "番茄",
+      "ja": "トマト",
+      "de": "Tomate",
+      "fr": "Tomate",
+      "es": "Tomate",
+      "zh-Hant": "番茄"
+    },
+    "notes": {
+      "en": "Low in purine, but some people report it as a trigger",
+      "ru": "Мало пуринов, но некоторые отмечают его как провокатор",
+      "zh-Hans": "嘌呤含量低，但有些人认为它是诱因",
+      "ja": "プリン体は少ないものの、誘因になると感じる人もいます",
+      "de": "Wenig Purin, aber manche erleben sie als Auslöser",
+      "fr": "Peu de purine, mais certaines personnes la citent comme déclencheur",
+      "es": "Baja en purina, pero algunas personas la señalan como desencadenante",
+      "zh-Hant": "普林含量低，但有些人認為它是誘因"
+    }
   },
   {
     "id": "cucumber",
@@ -789,7 +1540,18 @@
     "serving_g": 85,
     "mg_serving": 8,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Cucumber",
+      "ru": "Огурец",
+      "zh-Hans": "黄瓜",
+      "ja": "キュウリ",
+      "de": "Gurke",
+      "fr": "Concombre",
+      "es": "Pepino",
+      "zh-Hant": "小黃瓜"
+    },
+    "notes": {}
   },
   {
     "id": "onion",
@@ -801,7 +1563,18 @@
     "serving_g": 85,
     "mg_serving": 1.9,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Onion",
+      "ru": "Репчатый лук",
+      "zh-Hans": "洋葱",
+      "ja": "タマネギ",
+      "de": "Zwiebel",
+      "fr": "Oignon",
+      "es": "Cebolla",
+      "zh-Hant": "洋蔥"
+    },
+    "notes": {}
   },
   {
     "id": "lettuce",
@@ -813,7 +1586,18 @@
     "serving_g": 85,
     "mg_serving": 4,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Lettuce",
+      "ru": "Салат-латук",
+      "zh-Hans": "生菜",
+      "ja": "レタス",
+      "de": "Kopfsalat",
+      "fr": "Laitue",
+      "es": "Lechuga",
+      "zh-Hant": "萵苣"
+    },
+    "notes": {}
   },
   {
     "id": "celery",
@@ -825,7 +1609,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Celery",
+      "ru": "Сельдерей",
+      "zh-Hans": "芹菜",
+      "ja": "セロリ",
+      "de": "Sellerie",
+      "fr": "Céleri",
+      "es": "Apio",
+      "zh-Hant": "芹菜"
+    },
+    "notes": {}
   },
   {
     "id": "beetroot",
@@ -837,7 +1632,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Beetroot",
+      "ru": "Свёкла",
+      "zh-Hans": "甜菜根",
+      "ja": "ビーツ",
+      "de": "Rote Bete",
+      "fr": "Betterave",
+      "es": "Remolacha",
+      "zh-Hant": "甜菜根"
+    },
+    "notes": {}
   },
   {
     "id": "zucchini",
@@ -849,7 +1655,18 @@
     "serving_g": 85,
     "mg_serving": 11.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Zucchini (courgette)",
+      "ru": "Кабачок (цукини)",
+      "zh-Hans": "西葫芦",
+      "ja": "ズッキーニ",
+      "de": "Zucchini",
+      "fr": "Courgette",
+      "es": "Calabacín",
+      "zh-Hant": "櫛瓜"
+    },
+    "notes": {}
   },
   {
     "id": "cabbage",
@@ -861,7 +1678,18 @@
     "serving_g": 85,
     "mg_serving": 2.7,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Cabbage",
+      "ru": "Белокочанная капуста",
+      "zh-Hans": "卷心菜（包菜）",
+      "ja": "キャベツ",
+      "de": "Weißkohl",
+      "fr": "Chou",
+      "es": "Repollo",
+      "zh-Hant": "高麗菜"
+    },
+    "notes": {}
   },
   {
     "id": "eggplant",
@@ -873,7 +1701,18 @@
     "serving_g": 85,
     "mg_serving": 43.2,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Eggplant (aubergine)",
+      "ru": "Баклажан",
+      "zh-Hans": "茄子",
+      "ja": "ナス",
+      "de": "Aubergine",
+      "fr": "Aubergine",
+      "es": "Berenjena",
+      "zh-Hant": "茄子"
+    },
+    "notes": {}
   },
   {
     "id": "corn",
@@ -885,7 +1724,18 @@
     "serving_g": 85,
     "mg_serving": 10,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Sweetcorn",
+      "ru": "Сладкая кукуруза",
+      "zh-Hans": "甜玉米",
+      "ja": "スイートコーン",
+      "de": "Zuckermais",
+      "fr": "Maïs doux",
+      "es": "Maíz dulce",
+      "zh-Hant": "甜玉米"
+    },
+    "notes": {}
   },
   {
     "id": "avocado",
@@ -897,7 +1747,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Avocado",
+      "ru": "Авокадо",
+      "zh-Hans": "牛油果",
+      "ja": "アボカド",
+      "de": "Avocado",
+      "fr": "Avocat",
+      "es": "Aguacate",
+      "zh-Hant": "酪梨"
+    },
+    "notes": {}
   },
   {
     "id": "lentils_cooked",
@@ -909,7 +1770,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Lentils (cooked)",
+      "ru": "Чечевица (варёная)",
+      "zh-Hans": "小扁豆（熟）",
+      "ja": "レンズ豆（ゆで）",
+      "de": "Linsen (gekocht)",
+      "fr": "Lentilles (cuites)",
+      "es": "Lentejas (cocidas)",
+      "zh-Hant": "扁豆（熟）"
+    },
+    "notes": {}
   },
   {
     "id": "beans_cooked",
@@ -921,7 +1793,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Beans (cooked)",
+      "ru": "Фасоль (варёная)",
+      "zh-Hans": "豆类（熟）",
+      "ja": "豆（ゆで）",
+      "de": "Bohnen (gekocht)",
+      "fr": "Haricots (cuits)",
+      "es": "Alubias (cocidas)",
+      "zh-Hant": "豆類（熟）"
+    },
+    "notes": {}
   },
   {
     "id": "chickpeas_cooked",
@@ -933,7 +1816,18 @@
     "serving_g": 90,
     "mg_serving": 10.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Chickpeas (cooked)",
+      "ru": "Нут (варёный)",
+      "zh-Hans": "鹰嘴豆（熟）",
+      "ja": "ひよこ豆（ゆで）",
+      "de": "Kichererbsen (gekocht)",
+      "fr": "Pois chiches (cuits)",
+      "es": "Garbanzos (cocidos)",
+      "zh-Hant": "鷹嘴豆（熟）"
+    },
+    "notes": {}
   },
   {
     "id": "white_rice",
@@ -945,7 +1839,18 @@
     "serving_g": 140,
     "mg_serving": 8.3,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "White rice (cooked)",
+      "ru": "Белый рис (варёный)",
+      "zh-Hans": "白米饭",
+      "ja": "ごはん（白米）",
+      "de": "Weißer Reis (gekocht)",
+      "fr": "Riz blanc (cuit)",
+      "es": "Arroz blanco (cocido)",
+      "zh-Hant": "白米飯"
+    },
+    "notes": {}
   },
   {
     "id": "brown_rice",
@@ -957,7 +1862,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Brown rice (cooked)",
+      "ru": "Бурый рис (варёный)",
+      "zh-Hans": "糙米饭",
+      "ja": "玄米ごはん",
+      "de": "Naturreis (gekocht)",
+      "fr": "Riz complet (cuit)",
+      "es": "Arroz integral (cocido)",
+      "zh-Hant": "糙米飯"
+    },
+    "notes": {}
   },
   {
     "id": "pasta",
@@ -969,7 +1885,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Pasta (cooked)",
+      "ru": "Макароны (варёные)",
+      "zh-Hans": "意大利面（熟）",
+      "ja": "パスタ（ゆで）",
+      "de": "Nudeln (gekocht)",
+      "fr": "Pâtes (cuites)",
+      "es": "Pasta (cocida)",
+      "zh-Hant": "義大利麵（熟）"
+    },
+    "notes": {}
   },
   {
     "id": "white_bread",
@@ -981,7 +1908,18 @@
     "serving_g": 50,
     "mg_serving": 6.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "White bread",
+      "ru": "Белый хлеб",
+      "zh-Hans": "白面包",
+      "ja": "白パン（食パン）",
+      "de": "Weißbrot",
+      "fr": "Pain blanc",
+      "es": "Pan blanco",
+      "zh-Hant": "白麵包"
+    },
+    "notes": {}
   },
   {
     "id": "oatmeal_cooked",
@@ -993,7 +1931,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Oatmeal (cooked)",
+      "ru": "Овсяная каша",
+      "zh-Hans": "燕麦粥",
+      "ja": "オートミール（加熱）",
+      "de": "Haferbrei",
+      "fr": "Porridge d’avoine",
+      "es": "Gachas de avena",
+      "zh-Hant": "燕麥粥"
+    },
+    "notes": {}
   },
   {
     "id": "milk",
@@ -1005,7 +1954,18 @@
     "serving_g": 240,
     "mg_serving": 1.4,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Milk",
+      "ru": "Молоко",
+      "zh-Hans": "牛奶",
+      "ja": "牛乳",
+      "de": "Milch",
+      "fr": "Lait",
+      "es": "Leche",
+      "zh-Hant": "牛奶"
+    },
+    "notes": {}
   },
   {
     "id": "yogurt",
@@ -1017,7 +1977,18 @@
     "serving_g": 170,
     "mg_serving": 11.9,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Yogurt",
+      "ru": "Йогурт",
+      "zh-Hans": "酸奶",
+      "ja": "ヨーグルト",
+      "de": "Joghurt",
+      "fr": "Yaourt",
+      "es": "Yogur",
+      "zh-Hant": "優格"
+    },
+    "notes": {}
   },
   {
     "id": "cheddar",
@@ -1029,7 +2000,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Cheddar cheese",
+      "ru": "Сыр чеддер",
+      "zh-Hans": "切达奶酪",
+      "ja": "チェダーチーズ",
+      "de": "Cheddar-Käse",
+      "fr": "Fromage cheddar",
+      "es": "Queso cheddar",
+      "zh-Hant": "切達起司"
+    },
+    "notes": {}
   },
   {
     "id": "brie",
@@ -1041,7 +2023,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Brie",
+      "ru": "Сыр бри",
+      "zh-Hans": "布里奶酪",
+      "ja": "ブリーチーズ",
+      "de": "Brie",
+      "fr": "Brie",
+      "es": "Queso brie",
+      "zh-Hant": "布利起司"
+    },
+    "notes": {}
   },
   {
     "id": "gouda",
@@ -1053,7 +2046,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Gouda / Edam",
+      "ru": "Сыр гауда / эдам",
+      "zh-Hans": "高达 / 埃达姆奶酪",
+      "ja": "ゴーダ／エダムチーズ",
+      "de": "Gouda / Edamer",
+      "fr": "Gouda / Édam",
+      "es": "Queso gouda / edam",
+      "zh-Hant": "高達／艾登起司"
+    },
+    "notes": {}
   },
   {
     "id": "cottage_cheese",
@@ -1065,7 +2069,18 @@
     "serving_g": 110,
     "mg_serving": 8.8,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Cottage cheese",
+      "ru": "Зернёный творог",
+      "zh-Hans": "茅屋奶酪（农家干酪）",
+      "ja": "カッテージチーズ",
+      "de": "Hüttenkäse",
+      "fr": "Fromage cottage",
+      "es": "Queso cottage",
+      "zh-Hant": "茅屋起司"
+    },
+    "notes": {}
   },
   {
     "id": "cream_cheese",
@@ -1077,7 +2092,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Cream cheese",
+      "ru": "Сливочный сыр",
+      "zh-Hans": "奶油奶酪",
+      "ja": "クリームチーズ",
+      "de": "Frischkäse",
+      "fr": "Fromage frais à tartiner",
+      "es": "Queso crema",
+      "zh-Hant": "奶油乳酪"
+    },
+    "notes": {}
   },
   {
     "id": "egg",
@@ -1089,19 +2115,50 @@
     "serving_g": 50,
     "mg_serving": 0,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Egg",
+      "ru": "Яйцо",
+      "zh-Hans": "鸡蛋",
+      "ja": "卵",
+      "de": "Ei",
+      "fr": "Œuf",
+      "es": "Huevo",
+      "zh-Hant": "雞蛋"
+    },
+    "notes": {}
   },
   {
     "id": "cherries",
-    "name_en": "May help reduce flares (early research)",
-    "name_ru": "Может помочь снизить число приступов (ранние исследования)",
+    "name_en": "Cherries",
+    "name_ru": "Вишня, черешня",
     "group": "fruit",
     "level": "low",
     "mg_100g": null,
     "serving_g": null,
     "mg_serving": null,
     "note_en": "May help reduce flares (early research)",
-    "note_ru": "В наблюдательных исследованиях связывают с более редкими приступами"
+    "note_ru": "Может помочь снизить число приступов (ранние исследования)",
+    "names": {
+      "en": "Cherries",
+      "ru": "Вишня, черешня",
+      "zh-Hans": "樱桃",
+      "ja": "サクランボ",
+      "de": "Kirschen",
+      "fr": "Cerises",
+      "es": "Cerezas",
+      "zh-Hant": "櫻桃"
+    },
+    "notes": {
+      "en": "May help reduce flares (early research)",
+      "ru": "Может помочь снизить число приступов (ранние исследования)",
+      "zh-Hans": "可能有助于减少发作（初步研究）",
+      "ja": "発作を減らすのに役立つ可能性があります（初期の研究）",
+      "de": "Kann helfen, Anfälle zu verringern (erste Studien)",
+      "fr": "Pourrait aider à réduire les crises (premières études)",
+      "es": "Podría ayudar a reducir las crisis (estudios iniciales)",
+      "zh-Hant": "可能有助於減少發作（初步研究）"
+    }
   },
   {
     "id": "apple",
@@ -1113,7 +2170,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Apple",
+      "ru": "Яблоко",
+      "zh-Hans": "苹果",
+      "ja": "リンゴ",
+      "de": "Apfel",
+      "fr": "Pomme",
+      "es": "Manzana",
+      "zh-Hant": "蘋果"
+    },
+    "notes": {}
   },
   {
     "id": "pear",
@@ -1125,7 +2193,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Pear",
+      "ru": "Груша",
+      "zh-Hans": "梨",
+      "ja": "ナシ",
+      "de": "Birne",
+      "fr": "Poire",
+      "es": "Pera",
+      "zh-Hant": "梨子"
+    },
+    "notes": {}
   },
   {
     "id": "banana",
@@ -1137,7 +2216,18 @@
     "serving_g": 140,
     "mg_serving": 4.2,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Banana",
+      "ru": "Банан",
+      "zh-Hans": "香蕉",
+      "ja": "バナナ",
+      "de": "Banane",
+      "fr": "Banane",
+      "es": "Plátano / banana",
+      "zh-Hant": "香蕉"
+    },
+    "notes": {}
   },
   {
     "id": "orange",
@@ -1149,7 +2239,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Orange",
+      "ru": "Апельсин",
+      "zh-Hans": "橙子",
+      "ja": "オレンジ",
+      "de": "Orange",
+      "fr": "Orange",
+      "es": "Naranja",
+      "zh-Hant": "柳橙"
+    },
+    "notes": {}
   },
   {
     "id": "strawberry",
@@ -1161,7 +2262,18 @@
     "serving_g": 140,
     "mg_serving": 3.1,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Strawberries",
+      "ru": "Клубника",
+      "zh-Hans": "草莓",
+      "ja": "イチゴ",
+      "de": "Erdbeeren",
+      "fr": "Fraises",
+      "es": "Fresas",
+      "zh-Hant": "草莓"
+    },
+    "notes": {}
   },
   {
     "id": "blueberry",
@@ -1173,7 +2285,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Blueberries",
+      "ru": "Голубика, черника",
+      "zh-Hans": "蓝莓",
+      "ja": "ブルーベリー",
+      "de": "Heidelbeeren",
+      "fr": "Myrtilles",
+      "es": "Arándanos",
+      "zh-Hant": "藍莓"
+    },
+    "notes": {}
   },
   {
     "id": "grape",
@@ -1185,7 +2308,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Grapes",
+      "ru": "Виноград",
+      "zh-Hans": "葡萄",
+      "ja": "ブドウ",
+      "de": "Weintrauben",
+      "fr": "Raisin",
+      "es": "Uvas",
+      "zh-Hant": "葡萄"
+    },
+    "notes": {}
   },
   {
     "id": "peach",
@@ -1197,7 +2331,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Peach",
+      "ru": "Персик",
+      "zh-Hans": "桃子",
+      "ja": "モモ",
+      "de": "Pfirsich",
+      "fr": "Pêche",
+      "es": "Melocotón / durazno",
+      "zh-Hant": "桃子"
+    },
+    "notes": {}
   },
   {
     "id": "plum",
@@ -1209,7 +2354,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Plum",
+      "ru": "Слива",
+      "zh-Hans": "李子",
+      "ja": "プラム（スモモ）",
+      "de": "Pflaume",
+      "fr": "Prune",
+      "es": "Ciruela",
+      "zh-Hant": "李子"
+    },
+    "notes": {}
   },
   {
     "id": "watermelon",
@@ -1221,7 +2377,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Watermelon",
+      "ru": "Арбуз",
+      "zh-Hans": "西瓜",
+      "ja": "スイカ",
+      "de": "Wassermelone",
+      "fr": "Pastèque",
+      "es": "Sandía",
+      "zh-Hant": "西瓜"
+    },
+    "notes": {}
   },
   {
     "id": "pineapple",
@@ -1233,7 +2400,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Pineapple",
+      "ru": "Ананас",
+      "zh-Hans": "菠萝",
+      "ja": "パイナップル",
+      "de": "Ananas",
+      "fr": "Ananas",
+      "es": "Piña",
+      "zh-Hant": "鳳梨"
+    },
+    "notes": {}
   },
   {
     "id": "kiwi",
@@ -1245,7 +2423,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Kiwi",
+      "ru": "Киви",
+      "zh-Hans": "猕猴桃（奇异果）",
+      "ja": "キウイ",
+      "de": "Kiwi",
+      "fr": "Kiwi",
+      "es": "Kiwi",
+      "zh-Hant": "奇異果"
+    },
+    "notes": {}
   },
   {
     "id": "walnut",
@@ -1257,7 +2446,18 @@
     "serving_g": 30,
     "mg_serving": 5.9,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Walnuts",
+      "ru": "Грецкие орехи",
+      "zh-Hans": "核桃",
+      "ja": "クルミ",
+      "de": "Walnüsse",
+      "fr": "Noix",
+      "es": "Nueces",
+      "zh-Hant": "核桃"
+    },
+    "notes": {}
   },
   {
     "id": "almond",
@@ -1269,7 +2469,18 @@
     "serving_g": 30,
     "mg_serving": 9.4,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Almonds",
+      "ru": "Миндаль",
+      "zh-Hans": "杏仁",
+      "ja": "アーモンド",
+      "de": "Mandeln",
+      "fr": "Amandes",
+      "es": "Almendras",
+      "zh-Hant": "杏仁"
+    },
+    "notes": {}
   },
   {
     "id": "hazelnut",
@@ -1281,19 +2492,50 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Hazelnuts",
+      "ru": "Фундук",
+      "zh-Hans": "榛子",
+      "ja": "ヘーゼルナッツ",
+      "de": "Haselnüsse",
+      "fr": "Noisettes",
+      "es": "Avellanas",
+      "zh-Hant": "榛果"
+    },
+    "notes": {}
   },
   {
     "id": "coffee",
-    "name_en": "May lower gout risk (research)",
-    "name_ru": "Может снижать риск подагры (исследования)",
+    "name_en": "Coffee",
+    "name_ru": "Кофе",
     "group": "beverage",
     "level": "low",
     "mg_100g": null,
     "serving_g": null,
     "mg_serving": null,
     "note_en": "May lower gout risk (research)",
-    "note_ru": "В наблюдательных исследованиях связывают со сниженным риском"
+    "note_ru": "Может снижать риск подагры (исследования)",
+    "names": {
+      "en": "Coffee",
+      "ru": "Кофе",
+      "zh-Hans": "咖啡",
+      "ja": "コーヒー",
+      "de": "Kaffee",
+      "fr": "Café",
+      "es": "Café",
+      "zh-Hant": "咖啡"
+    },
+    "notes": {
+      "en": "May lower gout risk (research)",
+      "ru": "Может снижать риск подагры (исследования)",
+      "zh-Hans": "可能降低痛风风险（研究）",
+      "ja": "痛風のリスクを下げる可能性があります（研究）",
+      "de": "Kann das Gichtrisiko senken (Studien)",
+      "fr": "Pourrait réduire le risque de goutte (études)",
+      "es": "Podría reducir el riesgo de gota (estudios)",
+      "zh-Hant": "可能降低痛風風險（研究）"
+    }
   },
   {
     "id": "tea",
@@ -1305,7 +2547,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Tea",
+      "ru": "Чай",
+      "zh-Hans": "茶",
+      "ja": "お茶",
+      "de": "Tee",
+      "fr": "Thé",
+      "es": "Té",
+      "zh-Hant": "茶"
+    },
+    "notes": {}
   },
   {
     "id": "water",
@@ -1317,7 +2570,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Water",
+      "ru": "Вода",
+      "zh-Hans": "水",
+      "ja": "水",
+      "de": "Wasser",
+      "fr": "Eau",
+      "es": "Agua",
+      "zh-Hant": "水"
+    },
+    "notes": {}
   },
   {
     "id": "orange_juice",
@@ -1329,79 +2593,210 @@
     "serving_g": 240,
     "mg_serving": 2.6,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Orange juice",
+      "ru": "Апельсиновый сок",
+      "zh-Hans": "橙汁",
+      "ja": "オレンジジュース",
+      "de": "Orangensaft",
+      "fr": "Jus d’orange",
+      "es": "Zumo / jugo de naranja",
+      "zh-Hant": "柳橙汁"
+    },
+    "notes": {}
   },
   {
     "id": "soda_sugary",
-    "name_en": "Fructose can raise uric acid - a known trigger",
-    "name_ru": "Фруктоза может повышать мочевую кислоту - известный провокатор",
+    "name_en": "Sugary soda",
+    "name_ru": "Сладкая газировка",
     "group": "beverage",
     "level": "low",
     "mg_100g": null,
     "serving_g": null,
     "mg_serving": null,
     "note_en": "Fructose can raise uric acid - a known trigger",
-    "note_ru": "Фруктоза может повышать уровень мочевой кислоты"
+    "note_ru": "Фруктоза может повышать мочевую кислоту - известный провокатор",
+    "names": {
+      "en": "Sugary soda",
+      "ru": "Сладкая газировка",
+      "zh-Hans": "含糖汽水",
+      "ja": "加糖炭酸飲料",
+      "de": "Zuckerhaltige Limonade",
+      "fr": "Sodas sucrés",
+      "es": "Refrescos azucarados",
+      "zh-Hant": "含糖汽水"
+    },
+    "notes": {
+      "en": "Fructose can raise uric acid - a known trigger",
+      "ru": "Фруктоза может повышать мочевую кислоту - известный провокатор",
+      "zh-Hans": "果糖会升高尿酸，是已知的诱因",
+      "ja": "果糖は尿酸値を上げることがあります。よく知られた誘因です",
+      "de": "Fruktose kann die Harnsäure erhöhen - ein bekannter Auslöser",
+      "fr": "Le fructose peut augmenter l’acide urique - un déclencheur connu",
+      "es": "La fructosa puede elevar el ácido úrico - un desencadenante conocido",
+      "zh-Hant": "果糖會升高尿酸，是已知的誘因"
+    }
   },
   {
     "id": "wine_red",
-    "name_en": "Alcohol raises uric acid",
-    "name_ru": "Алкоголь повышает мочевую кислоту",
+    "name_en": "Red wine",
+    "name_ru": "Красное вино",
     "group": "alcohol",
     "level": "low",
     "mg_100g": 1.2,
     "serving_g": 148,
     "mg_serving": 1.8,
     "note_en": "Alcohol raises uric acid",
-    "note_ru": "Алкоголь может повышать уровень мочевой кислоты"
+    "note_ru": "Алкоголь повышает мочевую кислоту",
+    "names": {
+      "en": "Red wine",
+      "ru": "Красное вино",
+      "zh-Hans": "红葡萄酒",
+      "ja": "赤ワイン",
+      "de": "Rotwein",
+      "fr": "Vin rouge",
+      "es": "Vino tinto",
+      "zh-Hant": "紅葡萄酒"
+    },
+    "notes": {
+      "en": "Alcohol raises uric acid",
+      "ru": "Алкоголь повышает мочевую кислоту",
+      "zh-Hans": "酒精会升高尿酸",
+      "ja": "アルコールは尿酸値を上げます",
+      "de": "Alkohol erhöht die Harnsäure",
+      "fr": "L’alcool augmente l’acide urique",
+      "es": "El alcohol eleva el ácido úrico",
+      "zh-Hant": "酒精會升高尿酸"
+    }
   },
   {
     "id": "wine_white",
-    "name_en": "Alcohol raises uric acid",
-    "name_ru": "Алкоголь повышает мочевую кислоту",
+    "name_en": "White wine",
+    "name_ru": "Белое вино",
     "group": "alcohol",
     "level": "low",
     "mg_100g": 1.2,
     "serving_g": 148,
     "mg_serving": 1.8,
     "note_en": "Alcohol raises uric acid",
-    "note_ru": "Алкоголь может повышать уровень мочевой кислоты"
+    "note_ru": "Алкоголь повышает мочевую кислоту",
+    "names": {
+      "en": "White wine",
+      "ru": "Белое вино",
+      "zh-Hans": "白葡萄酒",
+      "ja": "白ワイン",
+      "de": "Weißwein",
+      "fr": "Vin blanc",
+      "es": "Vino blanco",
+      "zh-Hant": "白葡萄酒"
+    },
+    "notes": {
+      "en": "Alcohol raises uric acid",
+      "ru": "Алкоголь повышает мочевую кислоту",
+      "zh-Hans": "酒精会升高尿酸",
+      "ja": "アルコールは尿酸値を上げます",
+      "de": "Alkohol erhöht die Harnsäure",
+      "fr": "L’alcool augmente l’acide urique",
+      "es": "El alcohol eleva el ácido úrico",
+      "zh-Hant": "酒精會升高尿酸"
+    }
   },
   {
     "id": "spirits",
-    "name_en": "Alcohol raises uric acid",
-    "name_ru": "Алкоголь повышает мочевую кислоту",
+    "name_en": "Spirits (vodka, gin)",
+    "name_ru": "Крепкий алкоголь (водка, джин)",
     "group": "alcohol",
     "level": "low",
     "mg_100g": null,
     "serving_g": null,
     "mg_serving": null,
     "note_en": "Alcohol raises uric acid",
-    "note_ru": "Алкоголь может повышать уровень мочевой кислоты"
+    "note_ru": "Алкоголь повышает мочевую кислоту",
+    "names": {
+      "en": "Spirits (vodka, gin)",
+      "ru": "Крепкий алкоголь (водка, джин)",
+      "zh-Hans": "烈酒（伏特加、金酒）",
+      "ja": "蒸留酒（ウォッカ、ジン）",
+      "de": "Spirituosen (Wodka, Gin)",
+      "fr": "Spiritueux (vodka, gin)",
+      "es": "Destilados (vodka, ginebra)",
+      "zh-Hant": "烈酒（伏特加、琴酒）"
+    },
+    "notes": {
+      "en": "Alcohol raises uric acid",
+      "ru": "Алкоголь повышает мочевую кислоту",
+      "zh-Hans": "酒精会升高尿酸",
+      "ja": "アルコールは尿酸値を上げます",
+      "de": "Alkohol erhöht die Harnsäure",
+      "fr": "L’alcool augmente l’acide urique",
+      "es": "El alcohol eleva el ácido úrico",
+      "zh-Hant": "酒精會升高尿酸"
+    }
   },
   {
     "id": "beer",
-    "name_en": "Alcohol + malt purines - a common gout trigger",
-    "name_ru": "Алкоголь + пурины солода - частый провокатор подагры",
+    "name_en": "Beer",
+    "name_ru": "Пиво",
     "group": "alcohol",
     "level": "low",
     "mg_100g": 8.5,
     "serving_g": 355,
     "mg_serving": 30.2,
     "note_en": "Alcohol + malt purines - a common gout trigger",
-    "note_ru": "Алкоголь и пурины солода — частый индивидуальный триггер"
+    "note_ru": "Алкоголь + пурины солода - частый провокатор подагры",
+    "names": {
+      "en": "Beer",
+      "ru": "Пиво",
+      "zh-Hans": "啤酒",
+      "ja": "ビール",
+      "de": "Bier",
+      "fr": "Bière",
+      "es": "Cerveza",
+      "zh-Hant": "啤酒"
+    },
+    "notes": {
+      "en": "Alcohol + malt purines - a common gout trigger",
+      "ru": "Алкоголь + пурины солода - частый провокатор подагры",
+      "zh-Hans": "酒精 + 麦芽嘌呤，是常见的痛风诱因",
+      "ja": "アルコール＋麦芽のプリン体。痛風のよくある誘因です",
+      "de": "Alkohol + Malzpurine - ein häufiger Gicht-Auslöser",
+      "fr": "Alcool + purines du malt - un déclencheur fréquent de la goutte",
+      "es": "Alcohol + purinas de la malta - un desencadenante habitual de la gota",
+      "zh-Hant": "酒精 + 麥芽普林，是常見的痛風誘因"
+    }
   },
   {
     "id": "beer_free",
-    "name_en": "No alcohol, but still has malt purines",
-    "name_ru": "Без алкоголя, но пурины солода остаются",
+    "name_en": "Alcohol-free beer",
+    "name_ru": "Безалкогольное пиво",
     "group": "alcohol",
     "level": "low",
     "mg_100g": 2.9,
     "serving_g": 355,
     "mg_serving": 10.3,
     "note_en": "No alcohol, but still has malt purines",
-    "note_ru": "Без алкоголя, но содержит пурины солода"
+    "note_ru": "Без алкоголя, но пурины солода остаются",
+    "names": {
+      "en": "Alcohol-free beer",
+      "ru": "Безалкогольное пиво",
+      "zh-Hans": "无醇啤酒",
+      "ja": "ノンアルコールビール",
+      "de": "Alkoholfreies Bier",
+      "fr": "Bière sans alcool",
+      "es": "Cerveza sin alcohol",
+      "zh-Hant": "無酒精啤酒"
+    },
+    "notes": {
+      "en": "No alcohol, but still has malt purines",
+      "ru": "Без алкоголя, но пурины солода остаются",
+      "zh-Hans": "不含酒精，但仍含麦芽嘌呤",
+      "ja": "アルコールは含まないものの、麦芽のプリン体は含まれます",
+      "de": "Ohne Alkohol, aber mit Malzpurinen",
+      "fr": "Sans alcool, mais contient toujours des purines du malt",
+      "es": "Sin alcohol, pero sigue teniendo purinas de la malta",
+      "zh-Hant": "不含酒精，但仍含麥芽普林"
+    }
   },
   {
     "id": "dark_chocolate",
@@ -1413,7 +2808,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Dark chocolate",
+      "ru": "Тёмный шоколад",
+      "zh-Hans": "黑巧克力",
+      "ja": "ダークチョコレート",
+      "de": "Zartbitterschokolade",
+      "fr": "Chocolat noir",
+      "es": "Chocolate negro",
+      "zh-Hant": "黑巧克力"
+    },
+    "notes": {}
   },
   {
     "id": "honey",
@@ -1425,7 +2831,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Honey",
+      "ru": "Мёд",
+      "zh-Hans": "蜂蜜",
+      "ja": "はちみつ",
+      "de": "Honig",
+      "fr": "Miel",
+      "es": "Miel",
+      "zh-Hant": "蜂蜜"
+    },
+    "notes": {}
   },
   {
     "id": "sugar",
@@ -1437,7 +2854,18 @@
     "serving_g": null,
     "mg_serving": null,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Sugar",
+      "ru": "Сахар",
+      "zh-Hans": "白糖",
+      "ja": "砂糖",
+      "de": "Zucker",
+      "fr": "Sucre",
+      "es": "Azúcar",
+      "zh-Hant": "砂糖"
+    },
+    "notes": {}
   },
   {
     "id": "green_peas",
@@ -1449,7 +2877,18 @@
     "serving_g": 85,
     "mg_serving": 18.6,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Green peas",
+      "ru": "Зелёный горошек",
+      "zh-Hans": "青豌豆",
+      "ja": "グリーンピース",
+      "de": "Grüne Erbsen",
+      "fr": "Petits pois",
+      "es": "Guisantes / arvejas",
+      "zh-Hant": "豌豆仁"
+    },
+    "notes": {}
   },
   {
     "id": "tofu",
@@ -1461,7 +2900,18 @@
     "serving_g": 85,
     "mg_serving": 26.4,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Tofu",
+      "ru": "Тофу",
+      "zh-Hans": "豆腐",
+      "ja": "豆腐",
+      "de": "Tofu",
+      "fr": "Tofu",
+      "es": "Tofu",
+      "zh-Hant": "豆腐"
+    },
+    "notes": {}
   },
   {
     "id": "peanuts",
@@ -1473,6 +2923,17 @@
     "serving_g": 30,
     "mg_serving": 14.7,
     "note_en": null,
-    "note_ru": null
+    "note_ru": null,
+    "names": {
+      "en": "Peanuts",
+      "ru": "Арахис",
+      "zh-Hans": "花生",
+      "ja": "ピーナッツ",
+      "de": "Erdnüsse",
+      "fr": "Cacahuètes",
+      "es": "Cacahuetes / maní",
+      "zh-Hant": "花生"
+    },
+    "notes": {}
   }
 ]
