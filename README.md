@@ -21,6 +21,7 @@ Clean, open reference dataset of **123 foods** organized across 4 purine tiers (
   - Français: https://gout.okiapps.com/fr-fr/tools/uric-acid-converter/
   - Español: https://gout.okiapps.com/es-mx/tools/uric-acid-converter/
   - 繁體中文: https://gout.okiapps.com/zh-hant/tools/uric-acid-converter/
+- **Purine Food Lookup (45 Interactive Food Guides with Gram Slider):** https://gout.okiapps.com/foods/
 - **Practical Purine Food Guide:** https://gout.okiapps.com/guides/purine-food-guide/ · [На русском](https://gout.okiapps.com/ru/guides/purine-food-guide/)
 - **Honest App Comparison (Gout Diet vs GoutPal & GoutSnap):** https://gout.okiapps.com/compare/
 - **Private iPhone App (Gout Diet — Uric Acid & Purine Diary):** https://apps.apple.com/app/id6775062903 · [Website](https://gout.okiapps.com/) · [OkiApps Studio](https://okiapps.com/)
