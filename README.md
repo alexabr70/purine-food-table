@@ -1,3 +1,5 @@
+🌐 **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [繁體中文](README.zh-TW.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Nederlands](README.nl.md) · [Português (BR)](README.pt-BR.md)
+
 # Open Purine Food Table (123 Foods, 8 Languages) — USDA Release 2
 
 Clean, open reference dataset of **123 foods** organized across 4 purine tiers (`veryHigh`, `high`, `moderate`, `low`), including exact laboratory purine values (`mg / 100g`) and typical serving estimates (`mg / serving`) for **72 foods**, with official food names in **8 languages** (`EN`, `ZH-Hans`, `RU`, `JA`, `DE`, `FR`, `ES`, `ZH-Hant`).
@@ -24,7 +26,7 @@ Clean, open reference dataset of **123 foods** organized across 4 purine tiers (
 - **Purine Food Lookup (45 Interactive Food Guides with Gram Slider):** https://gout.okiapps.com/foods/
 - **Practical Purine Food Guide:** https://gout.okiapps.com/guides/purine-food-guide/ · [На русском](https://gout.okiapps.com/ru/guides/purine-food-guide/)
 - **Honest App Comparison (Gout Diet vs GoutPal & GoutSnap):** https://gout.okiapps.com/compare/
-- **Private iPhone App (Gout Diet — Uric Acid & Purine Diary):** https://apps.apple.com/app/id6775062903 · [Website](https://gout.okiapps.com/) · [OkiApps Studio](https://okiapps.com/)
+- **Private iPhone App (Gout Diet — Uric Acid & Purine Diary):** https://apps.apple.com/app/id6775062903?pt=128875023&ct=github-gout-en&mt=8 · [Website](https://gout.okiapps.com/) · [OkiApps Studio](https://okiapps.com/)
 
 ## Files
 - [`purine-foods.csv`](purine-foods.csv) — UTF-8 CSV table with all 123 foods in 8 languages, categories, tiers, `mg/100g`, serving grams, `mg/serving`, and notes
